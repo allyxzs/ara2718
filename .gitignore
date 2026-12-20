@@ -1,0 +1,19 @@
+# ARA 2718 — Fauna Guide · Reptiles
+# Local-first: keep guide notes, photos and exports out of git
+*.local
+*.export.json
+guide-notes/
+field-notes/
+photos/
+*.gpx
+.DS_Store
+Thumbs.db
+node_modules/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.log
+coverage/
+dist/
